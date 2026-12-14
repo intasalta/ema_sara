@@ -1,0 +1,16 @@
+{
+  "folder": "sara",
+  "station_id": 17198,
+  "station_uuid": "09a5e1dd-ec15-428d-9a78-042738783db3",
+  "name": "Sara",
+  "short_name": "GL08 Sara",
+  "city": "Colonia Santa Rosa",
+  "province": "Salta",
+  "location_label": "Colonia Santa Rosa, Orán, Salta",
+  "latitude": -23.45417,
+  "longitude": -64.40972,
+  "elevation_m": 360,
+  "model": "Davis Vantage Pro2 (WeatherLinkIP)",
+  "gateway_type": "WeatherLinkIP",
+  "weatherlink_url": "https://www.weatherlink.com/browse/09a5e1dd-ec15-428d-9a78-042738783db3"
+}

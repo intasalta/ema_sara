@@ -1,0 +1,64 @@
+                            ANNUAL CLIMATOLOGICAL SUMMARY
+
+NAME: GL08 SARA  CITY: COLONIA SANTA ROSA   STATE: SALTA
+ELEV:   360 m  LAT: 23° 27' 15" S  LONG: 64° 24' 35" W
+
+               TEMPERATURE (°C), HEAT BASE 18.3, COOL BASE 18.3
+                          DEP.  HEAT  COOL                                          
+        MEAN  MEAN        FROM  DEG   DEG                        MAX  MAX  MIN  MIN 
+ YR MO  MAX   MIN   MEAN  NORM  DAYS  DAYS  HI  DATE  LOW  DATE  >=32 <=0  <=0  <=-18 
+------------------------------------------------------------------------------------
+ 26  1
+ 26  2
+ 26  3
+ 26  4
+ 26  5
+ 26  6
+ 26  7
+ 26  8
+ 26  9
+ 26 10
+ 26 11
+ 26 12  22.3  22.3  22.3   0.0     0     0  22.3  11  22.3  11    0    0    0    0
+------------------------------------------------------------------------------------
+        22.3  22.3  22.3   0.0     0     0  22.3 DEC  22.3 DEC    0    0    0    0
+
+                                PRECIPITATION (mm)
+
+               DEP.   MAX        DAYS OF RAIN 
+               FROM   OBS.          OVER
+ YR MO  TOTAL  NORM   DAY  DATE  .2   2   20
+---------------------------------------------
+ 26  1
+ 26  2
+ 26  3
+ 26  4
+ 26  5
+ 26  6
+ 26  7
+ 26  8
+ 26  9
+ 26 10
+ 26 11
+ 26 12   0.3    0.0   0.3   11    1    0    0
+---------------------------------------------
+         0.3   0.0   0.3  DEC    1    0    0
+
+                                WIND SPEED (km/hr)
+                          DOM
+ YR MO   AVG.  HI   DATE  DIR
+---------------------------------
+ 26  1
+ 26  2
+ 26  3
+ 26  4
+ 26  5
+ 26  6
+ 26  7
+ 26  8
+ 26  9
+ 26 10
+ 26 11
+ 26 12   4.8   6.4   11     N
+---------------------------------
+         4.8   6.4  DEC     N
